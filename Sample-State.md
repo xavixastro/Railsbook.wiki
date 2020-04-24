@@ -52,6 +52,12 @@
         user_id: 3,
         content: "Call me ASAP"
       }
+      3: {
+        id: 1,
+        post_id: 3,
+        user_id: 1,
+        content: "Thank you!"
+      }
     },
     likes: {
       1: {
