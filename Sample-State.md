@@ -9,8 +9,7 @@
         last_name: "Snow",
         birthdate: "1995-04-22",
         genre: "male",
-        postIds: [1,3],
-        commentIds: [2, 5]
+        commentIds: [1, 2]
       },
       2: {
         id: 2,
@@ -19,8 +18,16 @@
         last_name: "Stark",
         birthdate: "2000-11-05",
         genre: "female",
-        postIds: [5,6],
-        commentIds: [1, 3]
+        commentIds: [3, 4]
+      }
+      3: {
+        id: 3,
+        email: "cersei@aa.io",
+        first_name: "Cersei",
+        last_name: "Lannister",
+        birthdate: "1980-06-17",
+        genre: "female",
+        commentIds: [5]
       }
     },
     profiles: {
@@ -30,33 +37,33 @@
         current_city: "San Francisco",
         hometown: "San Jose",
         about: "Learning how to code",
-        workplace: "Google",
-        education: "AA",
-        postIds: [1,4,6]
+        workplace: "Oracle",
+        education: "UCSF",
+        postIds: [1,2,3]
       },
-      1: {
-        id: 2
-        owner_id: 2,
-        current_city: "New York",
-        hometown: "San Diego",
-        about: "Animal lover",
-        workplace: null,
-        education: null,
-        postIds: [2]
-      }
     },
     posts: {
       1: {
-        profile_id: 2,  
-        author_id: 3,
-        content: "I love Railsbook!",
+        id: 1,
+        profile_id: 1,  
+        author_id: 1,
+        content: "This is my first post!",
         commentIds: [1,4,7],
         likeIds: [1,3,5]
       },
-      3: {
+      2: {
+        id: 2,
         profile_id: 1,  
-        author_id: 1,
-        content: "My first post!",
+        author_id: 2,
+        content: "Happy birthday John!",
+        commentIds: [1,4,7],
+        likeIds: [1,3,5] 
+      }
+      3: {
+        id: 3,
+        profile_id: 1,  
+        author_id: 3,
+        content: "I like your profile!",
         commentIds: [1,4,7],
         likeIds: [1,3,5] 
       }
