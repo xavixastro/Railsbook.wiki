@@ -21,7 +21,7 @@ Logged in users can edit and delete their own posts.
 Logged in users can comment posts.
 Logged in users can edit and delete their own comments.
 
-## 6. News Feed (05/06/2020, 2 day)
+## 6. News Feed (05/06/2020, 2 days)
 Users can view a newsfeed showing the most recent posts by their friends.
 Users can create new posts from their news feed.
 
