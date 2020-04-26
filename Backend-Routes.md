@@ -22,7 +22,8 @@
 
 ### `comments`
 * POST /api/posts/post_id/comments - add a comment
-* DELETE /api/posts/:post_id/comments - delete a comment
+* PATCH /api/comments/:id - edit a comment
+* DELETE /api/comments/:id - delete a comment
 
 ### `likes`
 * POST /api/posts/:post_id/likes - like a post
