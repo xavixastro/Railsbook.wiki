@@ -13,6 +13,11 @@
 * POST /api/session - log in
 * DELETE /api/session - log out
 
+### `profiles`
+* GET /api/profiles/:id - returns relevant profile information
+* POST /api/profiles - creates a profile
+* PATCH /api/profiles/:id - edit a profile
+
 ### `posts`
 * GET /api/posts - returns relevant posts (filtered by data/params)
 * GET /api/posts/:id - returns post
@@ -21,13 +26,13 @@
 * DELETE /api/posts/:id - remove a post
 
 ### `comments`
-* POST /api/posts/post_id/comments - add a comment
+* POST /api/comments - add a comment
 * PATCH /api/comments/:id - edit a comment
 * DELETE /api/comments/:id - delete a comment
 
 ### `likes`
-* POST /api/posts/:post_id/likes - like a post
-* DELETE /api/posts/:post_id/likes - unlike a post
+* POST /api/likes - like a post
+* DELETE /api/likes/:id - unlike a post
 
 ### `requests`
 * POST /api/requests/ - send a friend request
