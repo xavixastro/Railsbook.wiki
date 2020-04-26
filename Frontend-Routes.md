@@ -3,7 +3,7 @@ Our components are organized as follows:
 
 * `Root`
   * `App`
-    * `NavBar`
+    * `NavBar`(if logged in)
     * (main component goes here)
 
 The following routes, defined in App, will render under `NavBar`.
