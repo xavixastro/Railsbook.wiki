@@ -13,7 +13,7 @@ The following routes, defined in App, will render under `NavBar`.
   * `SignupForm`
 * `/feed`
   * `PostForm`
-  * `PostIndex`
+  * `FeedPostIndex`
     * `PostIndexItem`
       * `PostContent`
       * `CommentIndex`
@@ -27,7 +27,7 @@ The following routes, defined in App, will render under `NavBar`.
   * `FriendIndex`
     * `FriendIndexItem`
   * `PostForm`
-  * `PostIndex`
+  * `ProfilePostIndex`
     * `PostIndexItem`
       * `PostContent`
       * `CommentIndex`
