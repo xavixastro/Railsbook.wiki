@@ -9,25 +9,26 @@ Our components are organized as follows:
 The following routes, defined in App, will render under `NavBar`.
 
 * `/`
-  * `LoginForm`
+  * `LoginBar`
   * `SignupForm`
 * `/feed`
   * `PostForm`
   * `PostIndex`
     * `PostIndexItem`
+      * `PostContent`
       * `CommentIndex`
-      * `CommentIndexItem`
+      * `CommentForm`
 * `/users/:userId`
   * `ProfileBanner`
     * `CoverPhoto`
     * `ProfilePhoto`
     * `ProfileNavBar`
   * `ProfileInfo`
-    * `Bio`
   * `FriendIndex`
     * `FriendIndexItem`
   * `PostForm`
   * `PostIndex`
     * `PostIndexItem`
+      * `PostContent`
       * `CommentIndex`
-      * `CommentIndexItem`
+      * `CommentForm`
