@@ -119,8 +119,8 @@
     loading: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
-    posgtForm: ["Content cannot be blank"],
+    session: ["Incorrect username/password combination"],
+    posts: ["Content cannot be blank"],
   },
   session: { currentUserId: 1 }
 }
