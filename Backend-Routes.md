@@ -26,12 +26,14 @@
 * DELETE /api/posts/:id - remove a post
 
 ### `comments`
-* POST /api/comments - add a comment
+* GET /api/posts/:post_id/comments - returns all comments of a post
+* POST /api/posts/:post_id/comments - add a comment to a post
 * PATCH /api/comments/:id - edit a comment
 * DELETE /api/comments/:id - delete a comment
 
 ### `likes`
-* POST /api/likes - like a post
+* GET /api/posts/:post_id/likes - returns all likes of a post
+* POST /api/posts/:post_id/likes - like a post
 * DELETE /api/likes/:id - unlike a post
 
 ### `requests`
