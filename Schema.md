@@ -11,7 +11,7 @@
 | `first_name`         | string             | not null                           |
 | `last_name`          | string             | not null                           |
 | `birthdate`          | date               | not null                           |
-| `genre`              | string             | not null                           |
+| `gender`             | string             | not null                           |
 | `created_at`         | datetime           | not null                           |
 | `updated_at`         | datetime           | not null                           |
 
@@ -25,9 +25,9 @@
 | :------------------- | :----------------- |:---------------------------------- |
 | `id`                 | integer            | not null, primary key              |
 | `owner_id`           | integer            | not null, indexed, foreign key     |
-| `current_city`       | string             | not null                           |
-| `hometown`           | string             | not null                           |
-| `about`              | string             |                                    |
+| `current_city`       | string             |                                    |
+| `hometown`           | string             |                                    |
+| `about`              | text               |                                    |
 | `workplace`          | string             |                                    |
 | `education`          | string             |                                    |
 | `created_at`         | datetime           | not null                           |
@@ -44,7 +44,7 @@
 | `id`                 | integer            | not null, primary key              |
 | `profile_id`         | integer            | not null, indexed, foreign key     |
 | `author_id`          | integer            | not null, indexed, foreign key     |
-| `content`            | string             | not null                           |
+| `content`            | text               | not null                           |
 | `created_at`         | datetime           | not null                           |
 | `updated_at`         | datetime           | not null                           |
 
