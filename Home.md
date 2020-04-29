@@ -2,7 +2,7 @@ Welcome to the Railsbook wiki!
 
 # Railsbook Design Documents
 
-[Railsbook Live](https://github.com/xavixastro/Railsbook/wiki)
+[Railsbook Live](https://railsbook-aa.herokuapp.com/)
 
 * [MVP List](https://github.com/xavixastro/Railsbook/wiki/MVP-List)
 * [Schema](https://github.com/xavixastro/Railsbook/wiki/Schema)
